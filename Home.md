@@ -1,4 +1,4 @@
-** Project Description**
+# ** Project Description**
 
 The Employee Management System is a Java-based desktop application designed to streamline and simplify the management of employee records for small to medium-sized organizations. It supports basic CRUD operations (Create, Read, Update, Delete) with user-friendly interfaces and robust backend logic. This system aims to reduce the time and effort required for HR personnel to manage records, ensuring data integrity and security.
 
